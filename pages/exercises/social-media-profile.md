@@ -64,7 +64,8 @@ layout: quote
 # Solution
 
     
-```python {lines:true}    
+````md magic-move {lines:true}
+```python {*|1}
 display_name = input("Enter your full name: ")
 bio = input("Write a short bio: ")
 
@@ -82,3 +83,328 @@ print(f"  ({bio_length} characters)")
 print("=" * 30)
 ```
 
+```python {1}
+display_name = "Ada Lovelace"
+bio = input("Write a short bio: ")
+
+upper_name = display_name.upper()
+username = "@" + display_name.lower().replace(" ", "_")
+bio_length = len(bio)
+
+print()
+print("=" * 30)
+print(f"  {upper_name}")
+print(f"  {username}")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {2}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = display_name.upper()
+username = "@" + display_name.lower().replace(" ", "_")
+bio_length = len(bio)
+
+print()
+print("=" * 30)
+print(f"  {upper_name}")
+print(f"  {username}")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {4}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "Ada Lovelace".upper()
+username = "@" + display_name.lower().replace(" ", "_")
+bio_length = len(bio)
+
+print()
+print("=" * 30)
+print(f"  {upper_name}")
+print(f"  {username}")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {4}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@" + display_name.lower().replace(" ", "_")
+bio_length = len(bio)
+
+print()
+print("=" * 30)
+print(f"  {upper_name}")
+print(f"  {username}")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {5}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@" + "Ada Lovelace".lower().replace(" ", "_")
+bio_length = len(bio)
+
+print()
+print("=" * 30)
+print(f"  {upper_name}")
+print(f"  {username}")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {5}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@" + "ada lovelace".replace(" ", "_")
+bio_length = len(bio)
+
+print()
+print("=" * 30)
+print(f"  {upper_name}")
+print(f"  {username}")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {5}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@" + "ada_lovelace"
+bio_length = len(bio)
+
+print()
+print("=" * 30)
+print(f"  {upper_name}")
+print(f"  {username}")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {5}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@ada_lovelace"
+bio_length = len(bio)
+
+print()
+print("=" * 30)
+print(f"  {upper_name}")
+print(f"  {username}")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {6}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@ada_lovelace"
+bio_length = len("I love Python!")
+
+print()
+print("=" * 30)
+print(f"  {upper_name}")
+print(f"  {username}")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {6}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@ada_lovelace"
+bio_length = 14
+
+print()
+print("=" * 30)
+print(f"  {upper_name}")
+print(f"  {username}")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {9}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@ada_lovelace"
+bio_length = 14
+
+print()
+print("==============================")
+print(f"  {upper_name}")
+print(f"  {username}")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {10}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@ada_lovelace"
+bio_length = 14
+
+print()
+print("==============================")
+print(f"  ADA LOVELACE")
+print(f"  {username}")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {11}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@ada_lovelace"
+bio_length = 14
+
+print()
+print("==============================")
+print(f"  ADA LOVELACE")
+print(f"  @ada_lovelace")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+
+```python {12}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@ada_lovelace"
+bio_length = 14
+
+print()
+print("==============================")
+print(f"  ADA LOVELACE")
+print(f"  @ada_lovelace")
+print("==============================")
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {13}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@ada_lovelace"
+bio_length = 14
+
+print()
+print("==============================")
+print(f"  ADA LOVELACE")
+print(f"  @ada_lovelace")
+print("==============================")
+print(f"  I love Python!")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+
+```python {14}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@ada_lovelace"
+bio_length = 14
+
+print()
+print("==============================")
+print(f"  ADA LOVELACE")
+print(f"  @ada_lovelace")
+print("==============================")
+print(f"  I love Python!")
+print(f"  (14 characters)")
+print("=" * 30)
+```
+
+```python {14|*}
+display_name = "Ada Lovelace"
+bio = "I love Python!"
+
+upper_name = "ADA LOVELACE"
+username = "@ada_lovelace"
+bio_length = 14
+
+print()
+print("==============================")
+print(f"  ADA LOVELACE")
+print(f"  @ada_lovelace")
+print("==============================")
+print(f"  I love Python!")
+print(f"  (14 characters)")
+print("==============================")
+```
+
+```python
+display_name = input("Enter your full name: ")
+bio = input("Write a short bio: ")
+
+upper_name = display_name.upper()
+username = "@" + display_name.lower().replace(" ", "_")
+bio_length = len(bio)
+
+print()
+print("=" * 30)
+print(f"  {upper_name}")
+print(f"  {username}")
+print("=" * 30)
+print(f"  {bio}")
+print(f"  ({bio_length} characters)")
+print("=" * 30)
+```
+````
