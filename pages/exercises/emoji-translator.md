@@ -18,6 +18,7 @@ Replaces words in a sentence with emojis using .replace().
 
 ---
 layout: quote
+zoom: 1.2
 ---
     
     
@@ -37,6 +38,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
     
 
@@ -56,6 +58,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
     
    

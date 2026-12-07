@@ -1,6 +1,7 @@
 ---
 layout: quote
 section: Variables
+zoom: 1.2
 ---
 
 #  Variables
@@ -8,12 +9,19 @@ Now let's store information:
 
 <v-clicks>
 
+<div  class="code-scale" style="--code-scale: 1.1">
+
 ```python
 name = "Sarah"
 print(name)
 
 ```
+
+</div>
+
 </v-clicks>
+
+<br>
 
 <v-clicks>
 
@@ -30,12 +38,16 @@ layoutClass: gap-16
 
 # Python reads top to bottom
 
+<div  class="code-scale" style="--code-scale: 1.2">
+
 ```py {1|2|3|4}
 name = "Jack"
 print(name)
 name = "Angela"
 print(name)
 ```
+
+</div>
 
 ::right::
 

@@ -23,6 +23,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 

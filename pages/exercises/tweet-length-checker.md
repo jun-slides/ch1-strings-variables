@@ -17,6 +17,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Instructions
@@ -33,6 +34,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Starting code
@@ -49,6 +51,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Solution

@@ -11,13 +11,14 @@ Creates a social media profile card using all the string skills from this lesson
   <iframe
     v-if="$clicks >= 1"
     src="https://trinket.strivemath.org/embed/python3/4edd49c35db8?outputOnly=true&runOption=run&start=result"
-    class="w-full h-80 rounded-lg border border-gray-500/40 mt-6"
+    class="w-full h-90 rounded-lg border border-gray-500/40 mt-6"
   ></iframe>
 </div>
 
 
 ---
 layout: quote
+zoom: 1.2
 ---
     
     
@@ -37,6 +38,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
     
 
@@ -58,10 +60,12 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.1
 ---
     
    
 # Solution
+Let's say the user typed `'Ada Lovelace'` as their name and `'I love Python!'` as their bio
 
     
 ````md magic-move {lines:true}
@@ -83,7 +87,7 @@ print(f"  ({bio_length} characters)")
 print("=" * 30)
 ```
 
-```python {1}
+```python {1|2}
 display_name = "Ada Lovelace"
 bio = input("Write a short bio: ")
 
@@ -101,7 +105,7 @@ print(f"  ({bio_length} characters)")
 print("=" * 30)
 ```
 
-```python {2}
+```python {2|4}
 display_name = "Ada Lovelace"
 bio = "I love Python!"
 
@@ -137,7 +141,7 @@ print(f"  ({bio_length} characters)")
 print("=" * 30)
 ```
 
-```python {4}
+```python {4|5}
 display_name = "Ada Lovelace"
 bio = "I love Python!"
 
@@ -209,7 +213,7 @@ print(f"  ({bio_length} characters)")
 print("=" * 30)
 ```
 
-```python {5}
+```python {5|6}
 display_name = "Ada Lovelace"
 bio = "I love Python!"
 
@@ -245,7 +249,7 @@ print(f"  ({bio_length} characters)")
 print("=" * 30)
 ```
 
-```python {6}
+```python {6|8|9}
 display_name = "Ada Lovelace"
 bio = "I love Python!"
 
@@ -263,7 +267,7 @@ print(f"  ({bio_length} characters)")
 print("=" * 30)
 ```
 
-```python {9}
+```python {9|10}
 display_name = "Ada Lovelace"
 bio = "I love Python!"
 
@@ -281,7 +285,7 @@ print(f"  ({bio_length} characters)")
 print("=" * 30)
 ```
 
-```python {10}
+```python {10|11}
 display_name = "Ada Lovelace"
 bio = "I love Python!"
 
@@ -299,7 +303,7 @@ print(f"  ({bio_length} characters)")
 print("=" * 30)
 ```
 
-```python {11}
+```python {11|12}
 display_name = "Ada Lovelace"
 bio = "I love Python!"
 
@@ -318,7 +322,7 @@ print("=" * 30)
 ```
 
 
-```python {12}
+```python {12|13}
 display_name = "Ada Lovelace"
 bio = "I love Python!"
 
@@ -336,7 +340,7 @@ print(f"  ({bio_length} characters)")
 print("=" * 30)
 ```
 
-```python {13}
+```python {13|14}
 display_name = "Ada Lovelace"
 bio = "I love Python!"
 
@@ -354,7 +358,7 @@ print(f"  ({bio_length} characters)")
 print("=" * 30)
 ```
 
-```python {14}
+```python {14|15}
 display_name = "Ada Lovelace"
 bio = "I love Python!"
 
@@ -372,7 +376,7 @@ print(f"  (14 characters)")
 print("=" * 30)
 ```
 
-```python {14|*}
+```python {15|*}
 display_name = "Ada Lovelace"
 bio = "I love Python!"
 

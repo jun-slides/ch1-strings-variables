@@ -31,3 +31,11 @@ h1 .emoji {
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
+
+
+.code-scale pre.shiki,
+.code-scale code,
+.code-scale .shiki-magic-move-container {
+  font-size: calc(1rem * var(--code-scale, 1));
+  line-height: 1.45;
+}

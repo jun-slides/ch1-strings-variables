@@ -13,13 +13,14 @@ layout: quote
   <iframe
     v-if="$clicks >= 1"
     src="https://trinket.strivemath.org/embed/python3/c2b2781d8151?outputOnly=true&runOption=run&start=result"
-    class="w-full h-80 rounded-lg border border-gray-500/40 mt-6"
+    class="w-full h-90 rounded-lg border border-gray-500/40 mt-6"
   ></iframe>
 </div>
 
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Instructions
@@ -36,6 +37,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Starting Code
@@ -56,6 +58,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Solution

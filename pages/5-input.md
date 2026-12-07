@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Getting User Input
@@ -24,6 +25,7 @@ print(f"Hello, {name}!")
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Adding another input

@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Strings Concatenation
@@ -17,9 +18,11 @@ print("Hello" + "Angela")
 print("HelloAngela")
 ```
 
-```text
-HelloAngela
+```python
+print("HelloAngela")     # Outputs: HelloAngela
 ```
+
+
 
 ```python
 print("Hello" + "Angela") # Outputs: HelloAngela
@@ -44,9 +47,10 @@ print("Hello" + " " + "Angela")
 print("Hello Angela")  
 ```
 
-```text
-Hello Angela
+```python
+print("Hello Angela")             # Outputs: Hello Angela
 ```
+
 
 ```python
 print("Hello" + " " + "Angela")   # Outputs: Hello Angela
@@ -58,6 +62,7 @@ print("Hello" + " " + "Angela")   # Outputs: Hello Angela
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Repeating a string using *
@@ -76,22 +81,25 @@ print('abc' * 3)
 print('abcabcabc')
 ```
 
-```text
-abcabcabc
+```python
+print('abcabcabc')  # Output: abcabcabc
 ```
 
+
+
 ```python
-print('abc' * 3)  # abcabcabc
+print('abc' * 3)    # Output: abcabcabc
 ```
 
 ````
 
 
-[QUESTION] How would you add a space between abc to get ‘abc abc abc’ ?
+[QUESTION] How would you add a space between abc to get 'abc abc abc' ?
 </v-clicks>
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Concatenation exercises 1
@@ -112,6 +120,7 @@ s3 = 'cod'
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Concatenation exercises 2

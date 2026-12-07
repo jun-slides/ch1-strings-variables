@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Example 4: Preply name generator
@@ -17,6 +18,7 @@ Takes a first and last name and formats them into a Preply-style display name (t
 
 ---
 layout: quote
+zoom: 1.1
 ---
     
     
@@ -34,6 +36,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
     
 
@@ -52,11 +55,13 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
     
    
 # Solution
 
+Let's say the user typed `'muhammad'` as first name and `'junaid'` as last name
     
 ````md magic-move {lines:true}    
 ```python {*|1-3}

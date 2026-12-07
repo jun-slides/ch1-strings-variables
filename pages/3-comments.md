@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Comments
@@ -10,15 +11,22 @@ Comments are notes for humans - Python ignores them completely.
 
 </v-click>
 
+
+
+<div  class="code-scale" style="--code-scale: 1.1">
+
 <v-click>
 
 ```python {*|1|2|*} {lines:true}
 # This is a comment - Python skips this line
 print("Hello")  # You can also comment at the end of a line
 ```
-
-
 </v-click>
+
+</div>
+
+
+
 
 <v-click>
 

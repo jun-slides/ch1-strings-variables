@@ -18,6 +18,7 @@ Asks the user for random words, then puts them into a funny story template.
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Instructions
@@ -33,6 +34,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Starting code
@@ -49,6 +51,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Solution
@@ -96,5 +99,4 @@ print(f"Yesterday I saw a {animal} eating {food} at the {place}.")
 ````
 
 
-**\[MODIFY\]** Add one more input (maybe an action ending in -ing?) and update the story.
 </v-clicks>

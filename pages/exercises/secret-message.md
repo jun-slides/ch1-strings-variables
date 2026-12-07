@@ -21,6 +21,7 @@ Replace a with @ and e with 3 to make the message appear secret.
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Instructions
@@ -35,6 +36,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting Code
@@ -52,9 +54,12 @@ message = input("Enter a message: ")
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Wrong Solution
+Let's say the user typed `'Have a great day'` as input
+
 
 ````md magic-move {lines:true}
 ```python {*|1}
@@ -152,9 +157,11 @@ print("Encoded message: Hav3 a gr3at day")
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Correct Solution 1
+Let's say the user typed `'Have a great day'` as input
 
 ````md magic-move {lines:true}
 ```python {*|1}
@@ -226,10 +233,11 @@ print("Encoded message: H@v3 a gr3@t d@y")
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Correct Solution 2
-
+Let's say the user typed `'I ate a cake'` as input
 
 ````md magic-move {lines:true}
 ```python {*|1}

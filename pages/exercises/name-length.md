@@ -14,9 +14,12 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution
+
+Let's say the user types `'Muhammad'` as the input
 
 ````md magic-move {lines:true}
 ```python {*|1}

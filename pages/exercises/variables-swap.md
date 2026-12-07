@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Exercise: swap 2 variables
@@ -19,6 +20,7 @@ Asks for 2 values value1 and value2 then switches them.
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 
@@ -37,6 +39,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 
@@ -58,6 +61,7 @@ print(f"Second Value: {value2}")
 
 ---
 layout: quote
+zoom: 1.2
 ---
     
 # Wrong Solution
@@ -147,6 +151,7 @@ print(f"Second Value: 20")
 
 ---
 layout: quote
+zoom: 1.2
 ---
     
 # Correct Solution

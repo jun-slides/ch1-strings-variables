@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # String Methods
@@ -86,11 +87,33 @@ name.title()  # Muhammad Junaid
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Replace Text
 
-```python
+````md magic-move {lines:true}
+
+```python {*|1|2}
 message = "I like cats"
-message.replace("cat", "dog")  # I like dogs
+message.replace("cat", "dog")
 ```
+
+
+```python {2}
+message = "I like cats"
+"I like cats".replace("cat", "dog")
+```
+
+
+```python {2}
+message = "I like cats"
+"I like dogs"
+```
+
+```python 
+message = "I like cats"
+message.replace("cat", "dog")
+```
+
+````

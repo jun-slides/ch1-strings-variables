@@ -1,12 +1,18 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # f-strings - Mixing Text and Variables
 
-<v-clicks>
+<v-click>
 
 To include variables inside text, use **f-strings**:
+
+</v-click>
+
+
+<v-click>
 
 ```` md magic-move {lines: true}
 ```python {*|1|2}
@@ -25,11 +31,13 @@ print(f"Hello, {name}!")   # Output: Hello, Sarah!
 ```
 ````
 
-</v-clicks>
+</v-click>
+
 
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # f-strings - inserting multiple variables
@@ -58,6 +66,7 @@ print("Sarah lives in London.")
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Simple f-string exercises

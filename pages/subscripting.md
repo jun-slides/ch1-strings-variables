@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.15
 ---
 
 # Subscripting: Accessing Individual Characters
